@@ -1,47 +1,58 @@
-# Adobe Experience Platform Web SDK Plugins
+# Adobe Experience Platform Web SDK Integrations
 
-A comprehensive repository of SME-grade tracking scripts, XDM object extenders, and behavioral monitors designed to optimize implementations using the Adobe Experience Platform (AEP) Web SDK (`alloy.js`).
+A collection of server-to-server data connectors, edge-driven pipelines, and closed-loop marketing integrations designed to blend off-platform performance metadata with downstream Experience Data Model (XDM) event streams.
 
 ## At a Glance
-> **Key Decision Point:** These utilities are engineered specifically for the modern AEP Web SDK framework. Instead of mapping to legacy AppMeasurement variables (`s.eVar`, `s.prop`), these components dynamically manipulate and enrich the Experience Data Model (XDM) schema before payloads are transmitted to the Adobe Edge Network. Ensure your Edge Configuration and XDM schemas are fully configured to receive these specific field groups.
+> **Key Decision Point:** These integrations are architected to bypass client-side code entirely, leveraging automated server-side engines (e.g., Python engines executed via GitHub Actions) and Adobe Edge Network capabilities. By sending normalized metrics directly to your Report Suites and the Adobe Experience Platform (AEP) via the Adobe Data Insertion API, streaming HTTP inlets, or Edge Server-Side Forwarding, they eliminate reliance on expensive third-party middleware aggregators.
 
-## Core Tracking & Behavioral Analytics
+## Marketing & Media Connectors (Paid & Organic)
 
-This category focuses on capturing granular user engagement, localized interactions, and document lifecycle events within the modern event-driven SDK architecture. These utilities standardize DOM auditing and listener delegation, dynamically injecting interaction context directly into the `web.webInteraction` object.
+This suite bridges the gap between off-platform marketing execution and edge-driven behavioral data. By syncing cost, impressions, and platform-native engagement metrics, these pipelines enable precise, multi-dimensional Return on Ad Spend (ROAS) and Earned Media auditing inside Analysis Workspace and Customer Journey Analytics (CJA).
 
-*   **aemAssetTracker for Web SDK**
-*   **FormObserverPro**
-*   **rageClickDetector**
-*   **getEngagementMetrics**
-*   **getClipboardTracker**
-*   **getActivityMapContext**
+| Integration Suite | Purpose | Core Strategic Capabilities |
+| :--- | :--- | :--- |
+| **GSC-to-Adobe** | Organic Search Integration | Merges natural search volume, ranking position, and query-level visibility. |
+| **Google Ads-to-Adobe** | Paid Search Synchronization | Ingests keyword-level metrics, Quality Score variables, and SERP visibility share. |
+| **Meta Ads-to-Adobe** | Paid Social Normalization | Standardizes cross-network placements and platform-specific conversion definitions. |
+| **TikTok Ads-to-Adobe** | Short-Form Paid Social Sync | Aligns campaign auction performance with native behavioral video engagement. |
+| **Amazon Ads-to-Adobe** | Retail Media Network Integration | Correlates Sponsored Product spend and direct retail ad attribution with site logs. |
+| **Bing-to-Adobe** | Search Engine Parity Module | Normalizes non-Google search stats to achieve a comprehensive global SEO dataset. |
+| **LinkedIn Ads-to-Adobe** | B2B Paid Media Bridge | Maps professional campaign, account, and creative-level spend directly to B2B conversions. |
+| **Organic X-to-Adobe** | Public Conversation Auditor | Ingests native account metrics including Mentions, Likes, Reposts, and Replies. |
 
-## Performance & Environment Audits
+## CRM & Marketing Automation Gateways
 
-Utilities in this classification monitor the user’s technical ecosystem and site performance health directly from the browser window. By converting client-side errors, browser limitations, and performance markers into structured XDM metrics, teams can easily isolate how user experience directly impacts conversion performance at the Edge.
+Enterprise-tier entry points designed to align email orchestration and pipeline management with event-driven Web SDK data layer profiles. These gateways eliminate data silos by stitching anonymous web sessions to known contact profiles, enabling closed-loop lifecycle reporting, downstream XDM schema enrichment, and automated journey triggers.
 
-*   **getCoreWebVitals**
-*   **HardwareContextAuditor**
-*   **getClientSideIssues**
-*   **audioEnvironmentAuditor**
+*   **Salesforce Marketing Cloud (SFMC) Gateway**
+*   **Braze Real-Time Currents Pipeline**
+*   **HubSpot Inbound Lead & Funnel Connector**
+*   **Oracle Responsys Cross-Channel Lifecycle Bridge**
 
-## E-commerce & Conversion Intelligence
+## Social Platform & Content Extensions
 
-This suite provides deep-tier pathing and transactional context for digital merchandising applications leveraging the commerce XDM schema. Rather than tracking basic purchase receipts, these behavioral analyzers decode user intent patterns, predict return risks via shopping anomalies, and classify product discovery funnels to quantify exactly how users navigate stock and checkout logic.
+Advanced backend connectors designed to capture user engagement occurring entirely off-site. By ingesting rich, native studio data that client-side JavaScript cannot see, these integrations expand your Adobe data ecosystem into a comprehensive global content intelligence center.
 
-*   **ProductDiscoveryAuditor**
-*   **returnPropensityPredictor**
-*   **scarcityLogicTracker**
-*   **CartIntentAuditor**
+*   **YouTube Studio Backend Data Connector**
 
-## Data Hygiene, Schema Validation & Privacy
+## Media Optimization & Feedback Loops
 
-Governance and security utilities dedicated to protecting data integrity and preserving end-user privacy. These components dynamically intercept XDM objects before Edge transmission to strip prohibited Personally Identifiable Information (PII), validate schema object drift, and update real-time consent transitions to maintain strict data hygiene.
+Server-side and edge optimization pipelines that turn Web SDK data streams into a real-time signal engine for ad platforms. By leveraging Adobe Event Forwarding directly within the Adobe Experience Platform Datastream UI, these utilities securely transmit lower-funnel CRM conversion milestones and hashed identifiers back to ad network attribution APIs.
 
-*   **getPIIScrubber**
-*   **getDataLayerWatchdog**
-*   **consentChangeAuditor**
-*   **getQueryParamCleaner**
+*   **Google Ads Enhanced Conversions for Leads Loop**
+*   **Meta Conversions API (CAPI) Signal Pipeline**
+
+## Security, Privacy & Identity Synchronization
+
+Cross-domain utility bridges engineered to preserve attribution accuracy and data security in fragmented web environments. These tools ensure identity continuity across distinct domains without risking PII exposure, maintaining a unified Experience Cloud ID (ECID) across fragmented web properties.
+
+*   **Secure Cross-Domain `localStorage` Identity Bridge**
+
+## Governance, Auditing & Access Monitoring
+
+Automated compliance tools designed to monitor access control, track user engagement patterns, and safeguard corporate data inside the Adobe Experience Platform and Adobe Analytics administrative consoles.
+
+*   **Adobe Analytics User Audit & Access Monitor**
 
 ## Questions/Comments/Concerns
 
